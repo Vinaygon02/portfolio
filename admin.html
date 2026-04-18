@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin | Vinay Kumar</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">Vinay Kumar</div>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="admin.html" class="active">Admin</a></li>
+        </ul>
+    </nav>
+
+    <button id="themeToggle" class="theme-btn">☀️</button>
+    <a href="contact.html" class="nav-btn">Hire Me</a>
+</header>
+
+<section class="admin-page">
+
+    <div class="section-title">
+        <p>PRIVATE ACCESS</p>
+        <h1>Admin Panel</h1>
+    </div>
+
+    <div id="loginSection" class="admin-login">
+
+        <h2>Login</h2>
+
+        <input type="text" id="adminUser" placeholder="Username">
+        <input type="password" id="adminPass" placeholder="Password">
+
+        <button onclick="adminLogin()">Login</button>
+
+        <small id="loginError"></small>
+
+    </div>
+
+    <div id="dashboardSection" class="hidden">
+
+        <div class="dashboard-top">
+            <h2>Contact Responses</h2>
+            <button onclick="logoutAdmin()">Logout</button>
+        </div>
+
+        <div id="messageList" class="message-grid"></div>
+
+    </div>
+
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
